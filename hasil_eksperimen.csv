@@ -1,0 +1,5 @@
+Eksperimen,Aktivasi,Arsitektur,Neuron terbaik,CV acc,Train acc,Test acc,Test F1 (macro),Test F1 (weighted),Iterasi,10-fold CV acc (all data)
+Exp1: ReLU - 1 Hidden,ReLU,12-32-6,"(32,)",0.8142,1.0,0.8333,0.827,0.8292,1212,0.8208 ± 0.0411
+Exp2: ReLU - 2 Hidden,ReLU,12-64-16-6,"(64, 16)",0.8216,1.0,0.8485,0.8294,0.8459,603,0.8387 ± 0.0598
+Exp3: Sigmoid - 1 Hidden,Sigmoid,12-16-6,"(16,)",0.7534,0.962,0.7576,0.6853,0.7511,3000,0.7930 ± 0.0556
+Exp4: Sigmoid - 2 Hidden,Sigmoid,12-16-8-6,"(16, 8)",0.7269,0.9506,0.7879,0.6915,0.7722,3000,0.7873 ± 0.0689
